@@ -56,5 +56,5 @@ This app helps users record, track, and manage their shared or personal expenses
 
 ### ⚙️ Clone the Repository
 ```bash
-git clone https://github.com/<your-username>/expense-management-app.git
+git clone https://github.com/fayezghufran/Expenditure-Management-App.git
 cd expense-management-app
